@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore free lessons from Grade 1 to college, practice with interactive flashcards, and prepare a custom Canva presentation brief.">
+  <meta name="description" content="Explore free lessons from Grade 1 to college and practice with interactive flashcards.">
   <meta name="theme-color" content="#f8f7fc">
   <title>StudyBonao | Free lessons and flashcards</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -51,7 +51,7 @@
       </a>
       <nav class="navigation" aria-label="Main navigation">
         <a href="#materials" data-text="library">Library</a>
-        <a href="#commissions" data-text="presentations">Presentations</a>
+        <a href="#commissions" data-text="presentations" hidden>Presentations</a>
         <a href="#faq" data-text="faq">FAQ</a>
       </nav>
       <div class="header-actions">
@@ -113,7 +113,8 @@
       <noscript><p>Enable JavaScript to search the lesson library and use flashcards.</p></noscript>
     </section>
 
-    <section id="commissions" class="commissions" aria-labelledby="commissions-title">
+    <!-- Remove hidden from this section, its navigation link, and its FAQ entries to restore presentations. -->
+    <section id="commissions" class="commissions" aria-labelledby="commissions-title" hidden>
       <div class="section-heading">
         <div>
           <span class="section-icon"><svg class="icon"><use href="#i-layout"/></svg></span>
@@ -176,8 +177,8 @@
       <div class="section-heading"><div><h2 id="faq-title" data-text="faqHeading">Frequently asked questions</h2></div></div>
       <details><summary data-text="faqFreeQuestion">Are the lessons and flashcards free?</summary><p data-text="faqFreeAnswer">Yes. You can open every lesson and practice with its flashcards without an account. Use Print notes to print a lesson or save it as a PDF from your browser.</p></details>
       <details><summary data-text="faqSaveQuestion">Where are my saved lessons and flashcard progress?</summary><p data-text="faqSaveAnswer">They’re stored in this browser. Open Saved to find your bookmarks, or reopen a lesson to pick up a flashcard session.</p></details>
-      <details><summary data-text="faqEditQuestion">Can I edit my presentation afterwards?</summary><p data-text="faqEditAnswer">Pro decks include an editable Canva link. Standard decks are delivered as PDF or PPTX.</p></details>
-      <details><summary data-text="faqContentQuestion">What should I include in my presentation brief?</summary><p data-text="faqContentAnswer">Include your topic, preferred slide count, deadline, and any notes or links. Add a background color and any style preferences you want your designer to follow.</p></details>
+      <details hidden><summary data-text="faqEditQuestion">Can I edit my presentation afterwards?</summary><p data-text="faqEditAnswer">Pro decks include an editable Canva link. Standard decks are delivered as PDF or PPTX.</p></details>
+      <details hidden><summary data-text="faqContentQuestion">What should I include in my presentation brief?</summary><p data-text="faqContentAnswer">Include your topic, preferred slide count, deadline, and any notes or links. Add a background color and any style preferences you want your designer to follow.</p></details>
     </section>
   </main>
 
