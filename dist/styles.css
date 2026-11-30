@@ -34,7 +34,7 @@ button:disabled { cursor: default; }
 .brand-part { color: var(--brand); }
 .mark { display: inline-grid; place-items: center; background: var(--brand); color: white; width: 32px; height: 32px; border-radius: .55rem; }
 .mark .icon { width: 18px; height: 18px; }
-.navigation { display: flex; flex: 1; color: var(--muted); font-weight: 600; font-size: .94rem; flex-basis: 100%; order: 3; justify-content: flex-start; gap: 1.35rem; }
+.navigation { display: flex; flex: 1; flex-wrap: wrap; color: var(--muted); font-weight: 600; font-size: .94rem; flex-basis: 100%; order: 3; justify-content: flex-start; gap: 0 clamp(.75rem, 4vw, 1.35rem); }
 .navigation a { display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; padding: .42rem 0 .53rem; }
 .navigation a:first-child, .navigation a:hover, .footer-inner > a:last-child:hover { color: var(--brand); }
 .header-actions, .language { display: flex; align-items: center; }
@@ -226,22 +226,12 @@ dialog::backdrop { background: #20143399; backdrop-filter: blur(3px); }
   .hero h1 { font-size: clamp(2.75rem, 6.65vw, 4.05rem); }
   .hero-visual { order: 0; background-position: 43% center; position: absolute; inset: 0 0 0 auto; mask-image: linear-gradient(to right, transparent, black 23%); width: 58%; height: auto; }
   .shell { width: min(1200px, calc(100% - 4rem)); }
-  .header-inner { padding-top: 0; min-height: 76px; gap: 1.65rem; flex-wrap: nowrap; }
-  .wordmark { gap: .67rem; font-size: 1.48rem; }
-  .mark { border-radius: 11px; height: 38px; width: 38px; }
-  .mark .icon { height: 21px; width: 21px; }
-  .header-actions { gap: .7rem; margin-inline-start: 0; }
-  .header-actions .button { padding-inline: .9rem; }
-  .header-actions .button .icon, .hero-actions .icon { height: 1.2rem; width: 1.2rem; }
-  .language select { padding-left: 1.7rem; font-size: .9rem; }
-  .language > .icon:first-child { display: block; }
-  .navigation { order: 0; justify-content: center; flex-basis: 0%; gap: clamp(1rem, 3vw, 2.3rem); }
-  .navigation a { padding: .6rem 0; }
   .hero { margin-top: 2rem; border-radius: 24px; min-height: 395px; flex-direction: row; align-items: center; }
   .hero-kicker { margin-bottom: 1.1rem; }
   .hero p { margin-top: 1.2rem; }
   .hero-actions { margin-top: 1.52rem; }
   .hero-actions .button { gap: .48rem; padding-inline: 1rem; font-size: .92rem; }
+  .hero-actions .icon { height: 1.2rem; width: 1.2rem; }
   .facts { margin: 1.2rem 0 3.5rem; }
   .facts > div { flex-direction: row; min-height: 68px; gap: .65rem; padding: .7rem .65rem; line-height: inherit; text-align: start; font-size: .94rem; }
   .fact-icon { width: 34px; height: 34px; }
@@ -251,6 +241,17 @@ dialog::backdrop { background: #20143399; backdrop-filter: blur(3px); }
   .order { grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr); }
 }
 @media (min-width: 58rem) {
+  .header-inner { padding-top: 0; min-height: 76px; gap: 1.65rem; flex-wrap: nowrap; }
+  .wordmark { gap: .67rem; font-size: 1.48rem; }
+  .mark { border-radius: 11px; height: 38px; width: 38px; }
+  .mark .icon { height: 21px; width: 21px; }
+  .header-actions { gap: .7rem; margin-inline-start: 0; }
+  .header-actions .button { padding-inline: .9rem; }
+  .header-actions .button .icon { height: 1.2rem; width: 1.2rem; }
+  .language select { padding-left: 1.7rem; font-size: .9rem; }
+  .language > .icon:first-child { display: block; }
+  .navigation { order: 0; justify-content: center; flex-basis: 0%; gap: 0 clamp(1rem, 3vw, 2.3rem); }
+  .navigation a { padding: .6rem 0; }
   .lesson-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .filter-bar { gap: .75rem; grid-template-columns: minmax(0, 1fr) minmax(9rem, 12rem) minmax(11rem, 15rem); }
   .search { grid-column: auto; }
