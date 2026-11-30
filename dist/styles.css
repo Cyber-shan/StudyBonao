@@ -151,6 +151,7 @@ html[lang="fil"] .hero h1 { font-size: clamp(2.15rem, 5vw, 3.65rem); line-height
 .form-status:empty { display: none; }
 .form-status { color: #286048; font-size: .92rem; }
 .faq { max-width: 790px; margin: 0 auto 4rem; }
+.commissions[hidden] + .faq { margin-top: clamp(2.5rem, 5vw, 4.5rem); }
 .faq details { border-bottom: 1px solid var(--line); }
 .faq summary { padding: .95rem .3rem; cursor: pointer; font-weight: 700; }
 .faq summary::marker { color: var(--brand); }
