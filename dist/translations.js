@@ -70,6 +70,7 @@ const filipino = {
   topic: "Asignatura at paksa",
   topicPlaceholder: "Hal. Chemistry – Periodic trends",
   briefDetails: "Mga detalye",
+  detailsOptional: "(opsyonal)",
   detailsPlaceholder: "Bilang ng slide, estilo, tala, o link sa iyong materyal",
   background: "Background ng slide",
   colorPresets: "Mga kulay na pagpipilian",

@@ -44,7 +44,7 @@ function renderSwatches() {
     const button = document.createElement("button");
     button.type = "button";
     button.dataset.color = color;
-    button.style.backgroundColor = color;
+    button.style.setProperty("--swatch-color", color);
     button.title = tr(name);
     button.setAttribute("aria-label", tr(name));
     return button;

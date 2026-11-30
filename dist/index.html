@@ -147,25 +147,25 @@
         <div class="order-details">
           <h3 data-text="briefHeading">Build your presentation brief</h3>
           <p data-text="briefDescription">Download a brief with your plan, style preferences, and deadline. Share it with your designer to request a quote.</p>
-          <div class="estimate"><span data-text="estimate">Estimated price</span><strong id="estimate" aria-live="polite">₱450</strong></div>
         </div>
         <form id="brief">
-          <div class="form-row">
-            <label><span data-text="yourName">Your name</span><input name="name" autocomplete="name" maxlength="120" pattern=".*\S.*" required></label>
-            <label><span data-text="email">Email</span><input name="email" type="email" autocomplete="email" maxlength="254" required></label>
-          </div>
           <div class="form-row">
             <label><span data-text="plan">Plan</span><select name="plan"><option value="standard" data-text="standard">Standard deck</option><option value="pro" selected data-text="pro">Pro deck</option></select></label>
             <label><span data-text="deadline">Deadline</span><input name="deadline" type="date" required></label>
           </div>
           <label class="rush"><input name="rush" type="checkbox"><span data-text="rush">24-hour rush (+₱150, Pro only)</span></label>
+          <div class="estimate"><span data-text="estimate">Estimated price</span><strong id="estimate" aria-live="polite">₱450</strong></div>
           <label><span data-text="topic">Subject and topic</span><input name="topic" placeholder="e.g. Chemistry – Periodic trends" data-placeholder="topicPlaceholder" maxlength="200" pattern=".*\S.*" required></label>
-          <label><span data-text="briefDetails">Details</span><textarea name="details" rows="3" placeholder="Slide count, style, notes, or links to your content" data-placeholder="detailsPlaceholder" maxlength="6000"></textarea></label>
+          <label><span><span data-text="briefDetails">Details</span> <span class="field-hint" data-text="detailsOptional">(optional)</span></span><textarea name="details" rows="3" placeholder="Slide count, style, notes, or links to your content" data-placeholder="detailsPlaceholder" maxlength="6000"></textarea></label>
           <fieldset class="color-field">
             <legend data-text="background">Slide background</legend>
             <div class="color-controls"><div id="swatches" class="swatches" role="group" aria-label="Color presets" data-label="colorPresets"></div><label class="custom-color"><input name="background" type="color" value="#ffffff"><span data-text="customColor">Custom color</span></label></div>
             <div id="slide-preview" data-text="colorPreview">Slide background preview</div>
           </fieldset>
+          <div class="form-row">
+            <label><span data-text="yourName">Your name</span><input name="name" autocomplete="name" maxlength="120" pattern=".*\S.*" required></label>
+            <label><span data-text="email">Email</span><input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+          </div>
           <button class="button button-primary" type="submit"><svg class="icon"><use href="#i-download"/></svg><span data-text="downloadBrief">Download brief</span></button>
           <p id="brief-status" class="form-status" role="status"></p>
         </form>
