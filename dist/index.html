@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore free lessons from Grade 1 to college, practice with interactive flashcards, and prepare a custom Canva presentation brief.">
+  <meta name="theme-color" content="#f8f7fc">
+  <title>StudyBonao | Free lessons and flashcards</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="lessons.js"></script>
+  <script defer src="diagrams.js"></script>
+  <script defer src="translations.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="presentations.js"></script>
+</head>
+<body id="top">
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2.5-9-1v14c3-1.5 6-1 9 1 3-2 6-2.5 9-1V5c-3-1.5-6-1-9 1v14"/></symbol>
+    <symbol id="i-cards" viewBox="0 0 24 24"><rect x="5" y="3" width="15" height="15" rx="2"/><path d="M2 7v12a3 3 0 0 0 3 3h12M9 8h7m-7 4h5"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16l-6-4-6 4z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="i-grade" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5m4-2v7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 2c1.2 6 4 8.8 10 10-6 1.2-8.8 4-10 10-1.2-6-4-8.8-10-10 6-1.2 8.8-4 10-10Z"/></symbol>
+    <symbol id="i-language" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+    <symbol id="i-math" viewBox="0 0 24 24"><path d="M3 6h8M7 2v8m6-4h8M4 15l6 6m0-6-6 6m9-5h8m-8 4h8"/></symbol>
+    <symbol id="i-science" viewBox="0 0 24 24"><path d="M9 3h6m-5 0v7l-5.4 8.5A1.6 1.6 0 0 0 6 21h12a1.6 1.6 0 0 0 1.4-2.5L14 10V3m-6 12h8"/></symbol>
+    <symbol id="i-type" viewBox="0 0 24 24"><path d="m3 18 5-12 5 12M5 14h6m9 4v-6m0 2c0-3-5-3-5 0s5 3 5 0"/></symbol>
+    <symbol id="i-world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a13 13 0 0 0 0 18 13 13 0 0 0 0-18ZM3 12h18"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-2-15-4 18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16M8 16v-4m5 4V8m5 8V5"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5H3zm2 12h14M7 11v6m5-6v6m5-6v6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3h10v5M7 17H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-3m-10-3h10v7H7zm10-3h1"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18m-12 0v11"/></symbol>
+    <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-3 7m3-13v6h-6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  </svg>
+  <a class="skip" href="#materials" data-text="skip">Skip to lessons</a>
+  <header class="site-head">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#top" aria-label="StudyBonao">
+        <span class="mark"><svg class="icon"><use href="#i-book"/></svg></span>
+        <span>Study<span class="brand-part">Bonao</span></span>
+      </a>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="#materials" data-text="library">Library</a>
+        <a href="#commissions" data-text="presentations">Presentations</a>
+        <a href="#faq" data-text="faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        <label class="language">
+          <svg class="icon"><use href="#i-language"/></svg>
+          <select id="language" aria-label="Language">
+            <option value="en">English</option>
+            <option value="fil">Filipino</option>
+          </select>
+          <svg class="icon caret"><use href="#i-chevron"/></svg>
+        </label>
+        <button id="saved-shortcut" class="button button-subtle" type="button" aria-pressed="false">
+          <svg class="icon"><use href="#i-bookmark"/></svg><span data-text="saved">Saved</span>
+          <span id="saved-count" class="saved-count" hidden></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-visual" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <div class="hero-kicker"><svg class="icon"><use href="#i-spark"/></svg><span data-text="heroKicker">FREE STUDY LIBRARY</span></div>
+        <h1 id="hero-title"><span data-text="heroLine1">Study a little.</span><br><em data-text="heroLine2">Remember more.</em></h1>
+        <p data-text="heroDescription">Find free lessons, practice with flashcards, and save the topics you want to revisit.</p>
+        <div class="hero-actions">
+          <a class="button button-yellow" href="#materials"><svg class="icon"><use href="#i-book"/></svg><span data-text="browse">Browse lessons</span></a>
+          <button type="button" class="button button-ghost" id="try-flashcards"><svg class="icon"><use href="#i-cards"/></svg><span data-text="tryCards">Try flashcards</span></button>
+        </div>
+      </div>
+    </section>
+    <div class="facts">
+      <div><span class="fact-icon"><svg class="icon"><use href="#i-book"/></svg></span><span><strong id="lesson-count">511</strong> <span data-text="freeLessons">free lessons</span></span></div>
+      <div><span class="fact-icon"><svg class="icon"><use href="#i-grade"/></svg></span><span data-text="allGrades">Grade 1 to college</span></div>
+      <div><span class="fact-icon"><svg class="icon"><use href="#i-cards"/></svg></span><span data-text="eachLesson">Flashcards in every lesson</span></div>
+    </div>
+
+    <section id="materials" class="library" aria-labelledby="library-title">
+      <div class="section-heading">
+        <div><h2 id="library-title" data-text="libraryHeading">Find your next lesson</h2><p data-text="libraryDescription">Search for a topic or narrow the library by subject and grade.</p></div>
+        <button id="resume" class="button button-subtle resume" type="button" hidden></button>
+      </div>
+      <div class="filter-bar">
+        <form id="library-search" role="search" class="search">
+          <svg class="icon"><use href="#i-search"/></svg>
+          <input id="query" type="search" placeholder="Search topics, e.g. photosynthesis" aria-label="Search lessons" data-placeholder="searchPlaceholder" data-label="searchLabel">
+          <kbd aria-hidden="true">/</kbd>
+        </form>
+        <label class="select-box"><svg class="icon"><use href="#i-grade"/></svg><select id="grade" aria-label="Filter by grade" data-label="filterGrade"></select><svg class="icon caret"><use href="#i-chevron"/></svg></label>
+        <label class="select-box select-subject"><svg class="icon"><use href="#i-book"/></svg><select id="subject" aria-label="Filter by subject" data-label="filterSubject"></select><svg class="icon caret"><use href="#i-chevron"/></svg></label>
+      </div>
+      <div class="result-bar">
+        <p id="result-count" role="status"></p>
+        <button type="button" id="reset" class="text-button" hidden data-text="reset">Clear filters</button>
+      </div>
+      <div id="lesson-grid" class="lesson-grid"></div>
+      <div class="more-row"><button id="more" type="button" class="button button-subtle" hidden><span data-text="more">Show more lessons</span><svg class="icon"><use href="#i-chevron"/></svg></button></div>
+      <noscript><p>Enable JavaScript to search the lesson library and use flashcards.</p></noscript>
+    </section>
+
+    <section id="commissions" class="commissions" aria-labelledby="commissions-title">
+      <div class="section-heading">
+        <div>
+          <span class="section-icon"><svg class="icon"><use href="#i-layout"/></svg></span>
+          <h2 id="commissions-title" data-text="commissionHeading">Custom Canva presentations</h2>
+          <p data-text="commissionDescription">Choose a plan for your class report, thesis defense, or club pitch. Then put together a brief with your topic and deadline.</p>
+        </div>
+      </div>
+      <div class="plan-grid">
+        <article class="plan">
+          <h3 data-text="standard">Standard deck</h3>
+          <p class="price">₱250 <span data-text="slides8">/ up to 8 slides</span></p>
+          <ul>
+            <li data-text="standardDesign">Custom background and a clean theme</li>
+            <li data-text="standardFormat">Delivered as PDF or PPTX</li>
+            <li data-text="standardTime">2-day turnaround</li>
+          </ul>
+          <a class="button button-subtle" href="#order" data-plan="standard" data-text="chooseStandard">Choose Standard</a>
+        </article>
+        <article class="plan plan-pro">
+          <h3 data-text="pro">Pro deck</h3>
+          <p class="price">₱450 <span data-text="slides15">/ up to 15 slides</span></p>
+          <ul>
+            <li data-text="proDesign">Custom colors, icons, charts, and background</li>
+            <li data-text="proFormat">PDF or PPTX, editable Canva link, and one revision</li>
+            <li data-text="proTime">24-hour rush available for ₱150</li>
+          </ul>
+          <a class="button button-primary" href="#order" data-plan="pro" data-text="choosePro">Choose Pro</a>
+        </article>
+      </div>
+      <div class="order" id="order">
+        <div class="order-details">
+          <h3 data-text="briefHeading">Build your presentation brief</h3>
+          <p data-text="briefDescription">Download a brief with your plan, style preferences, and deadline. Share it with your designer to request a quote.</p>
+          <div class="estimate"><span data-text="estimate">Estimated price</span><strong id="estimate" aria-live="polite">₱450</strong></div>
+        </div>
+        <form id="brief">
+          <div class="form-row">
+            <label><span data-text="yourName">Your name</span><input name="name" autocomplete="name" maxlength="120" pattern=".*\S.*" required></label>
+            <label><span data-text="email">Email</span><input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+          </div>
+          <div class="form-row">
+            <label><span data-text="plan">Plan</span><select name="plan"><option value="standard" data-text="standard">Standard deck</option><option value="pro" selected data-text="pro">Pro deck</option></select></label>
+            <label><span data-text="deadline">Deadline</span><input name="deadline" type="date" required></label>
+          </div>
+          <label class="rush"><input name="rush" type="checkbox"><span data-text="rush">24-hour rush (+₱150, Pro only)</span></label>
+          <label><span data-text="topic">Subject and topic</span><input name="topic" placeholder="e.g. Chemistry – Periodic trends" data-placeholder="topicPlaceholder" maxlength="200" pattern=".*\S.*" required></label>
+          <label><span data-text="briefDetails">Details</span><textarea name="details" rows="3" placeholder="Slide count, style, notes, or links to your content" data-placeholder="detailsPlaceholder" maxlength="6000"></textarea></label>
+          <fieldset class="color-field">
+            <legend data-text="background">Slide background</legend>
+            <div class="color-controls"><div id="swatches" class="swatches" role="group" aria-label="Color presets" data-label="colorPresets"></div><label class="custom-color"><input name="background" type="color" value="#ffffff"><span data-text="customColor">Custom color</span></label></div>
+            <div id="slide-preview" data-text="colorPreview">Slide background preview</div>
+          </fieldset>
+          <button class="button button-primary" type="submit"><svg class="icon"><use href="#i-download"/></svg><span data-text="downloadBrief">Download brief</span></button>
+          <p id="brief-status" class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="faq" aria-labelledby="faq-title">
+      <div class="section-heading"><div><h2 id="faq-title" data-text="faqHeading">Frequently asked questions</h2></div></div>
+      <details><summary data-text="faqFreeQuestion">Are the lessons and flashcards free?</summary><p data-text="faqFreeAnswer">Yes. You can open every lesson and practice with its flashcards without an account. Use Print notes to print a lesson or save it as a PDF from your browser.</p></details>
+      <details><summary data-text="faqSaveQuestion">Where are my saved lessons and flashcard progress?</summary><p data-text="faqSaveAnswer">They’re stored in this browser. Open Saved to find your bookmarks, or reopen a lesson to pick up a flashcard session.</p></details>
+      <details><summary data-text="faqEditQuestion">Can I edit my presentation afterwards?</summary><p data-text="faqEditAnswer">Pro decks include an editable Canva link. Standard decks are delivered as PDF or PPTX.</p></details>
+      <details><summary data-text="faqContentQuestion">What should I include in my presentation brief?</summary><p data-text="faqContentAnswer">Include your topic, preferred slide count, deadline, and any notes or links. Add a background color and any style preferences you want your designer to follow.</p></details>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="shell footer-inner">
+    <a class="wordmark" href="#top" aria-label="StudyBonao"><span class="mark"><svg class="icon"><use href="#i-book"/></svg></span><span>Study<span class="brand-part">Bonao</span></span></a>
+    <span>© 2026 StudyBonao</span>
+    <a href="#materials" data-text="library">Library</a>
+  </div></footer>
+
+  <dialog id="lesson-dialog" aria-labelledby="lesson-title">
+    <div class="dialog-inner">
+      <header class="dialog-header">
+        <div><div id="lesson-meta" class="lesson-meta"></div><h2 id="lesson-title" tabindex="-1"></h2></div>
+        <button id="close-lesson" class="icon-button" type="button" aria-label="Close lesson" data-label="close" autofocus><svg class="icon"><use href="#i-close"/></svg></button>
+      </header>
+      <div class="lesson-toolbar">
+        <div class="lesson-tabs" role="group" aria-label="Lesson view" data-label="lessonView">
+          <button id="show-notes" type="button" aria-pressed="true" aria-controls="notes-panel"><svg class="icon"><use href="#i-book"/></svg><span data-text="notes">Notes</span></button>
+          <button id="show-cards" type="button" aria-pressed="false" aria-controls="cards-panel"><svg class="icon"><use href="#i-cards"/></svg><span data-text="flashcards">Flashcards</span></button>
+        </div>
+        <div class="lesson-tools">
+          <button type="button" id="lesson-save" class="icon-button" aria-pressed="false"></button>
+          <button type="button" id="print-notes" class="icon-button" title="Print notes" aria-label="Print notes" data-label="print" data-title="print"><svg class="icon"><use href="#i-print"/></svg></button>
+        </div>
+      </div>
+      <div id="notes-panel" class="lesson-panel"></div>
+      <div id="cards-panel" class="lesson-panel cards-panel" hidden></div>
+    </div>
+  </dialog>
+</body>
+</html>
