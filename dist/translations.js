@@ -48,6 +48,7 @@ const filipino = {
   commissionDescription: "Pumili ng plano para sa ulat sa klase, thesis defense, o club pitch. Gumawa ng brief na may paksa at takdang petsa.",
   standard: "Standard deck",
   pro: "Pro deck",
+  free: "Libre",
   slides8: "/ hanggang 8 slide",
   slides15: "/ hanggang 15 slide",
   standardDesign: "Pasadyang background at simpleng disenyo",

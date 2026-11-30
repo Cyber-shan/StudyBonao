@@ -23,7 +23,7 @@ function refreshEstimate() {
   const pro = planField.value === "pro";
   rushField.disabled = !pro;
   if (!pro) rushField.checked = false;
-  const amount = (pro ? 450 : 250) + (rushField.checked ? 150 : 0);
+  const amount = (pro ? 140 : 0) + (rushField.checked ? 150 : 0);
   $("#estimate").textContent = new Intl.NumberFormat("en-PH", {
     style: "currency", currency: "PHP", maximumFractionDigits: 0,
   }).format(amount);
