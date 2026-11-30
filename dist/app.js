@@ -145,7 +145,7 @@ function setInterfaceLanguage() {
 
 function subjectMark(subject) {
   const [symbol, tone] = subjectStyles[subject];
-  return `<span class="subject-mark tone-${tone}"><span class="subject-symbol">${icon(symbol)}</span>${escapeHtml(tr(subject))}</span>`;
+  return `<span class="subject-mark tone-${tone}"><span class="subject-symbol">${icon(symbol)}</span><span class="subject-label">${escapeHtml(tr(subject))}</span></span>`;
 }
 
 function bookmarkLabel(lesson) {
